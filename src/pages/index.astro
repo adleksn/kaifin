@@ -19,7 +19,7 @@ import { generatedImages, homeCuisine, homeSettings, homeVenue, withBase } from 
 
   <section id="about" class="home-story home-section">
     <div class="home-story__media">
-      <img src={generatedImages.about} alt="Интерьер ресторана Кайфын" loading="lazy" />
+      <img src={generatedImages.about} alt="Шеф-повар ресторана Кайфын" loading="lazy" />
     </div>
     <div class="home-story__content">
       <div class="home-story__copy">
@@ -39,7 +39,9 @@ import { generatedImages, homeCuisine, homeSettings, homeVenue, withBase } from 
 
   <section class="home-venue home-section">
     <div class="home-section__heading"><h2>{homeVenue.title}</h2><p>{homeVenue.description}</p></div>
-    <div class="home-venue__facts">{homeVenue.facts.map((fact) => <div><strong>{fact.value}</strong><span>{fact.label}</span></div>)}</div>
+    <div class="home-venue__rooms">
+      {homeVenue.floors.map((floor) => <section class="home-venue__floor"><p class="home-venue__floor-label">{floor.floor}</p>{floor.rooms.map((room) => <div class="home-venue__room"><h3>{room.title}</h3><p>{room.description}</p></div>)}</section>)}
+    </div>
     <PhotoCarousel ariaLabel="Пространство ресторана" images={homeVenue.images} className="home-venue__gallery" />
   </section>
 

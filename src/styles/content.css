@@ -2379,6 +2379,62 @@ body:has(.banquet-hero) { overflow-x:clip; }
   .home-venue__facts div { padding:18px 7px; }
 }
 
+/* Room descriptions replace the former numeric fact strip while preserving
+   the existing hall gallery directly beneath them. */
+.home-venue__rooms {
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:clamp(18px, 3vw, 42px);
+  margin:clamp(28px, 4vw, 54px) 0 clamp(34px, 5vw, 60px);
+}
+.home-venue__floor {
+  min-width:0;
+  padding:clamp(24px, 3vw, 40px);
+  border:1px solid rgb(238 224 197 / .38);
+  background:rgb(19 3 0 / .12);
+}
+.home-venue__floor-label {
+  margin:0 0 20px;
+  color:var(--brand-cream);
+  font-size:clamp(22px, 2vw, 30px) !important;
+  font-weight:700;
+  line-height:1;
+}
+.home-venue__room + .home-venue__room {
+  margin-top:26px;
+  padding-top:26px;
+  border-top:1px solid rgb(238 224 197 / .28);
+}
+.home-venue__room h3 {
+  margin:0 0 10px;
+  color:var(--brand-cream);
+  font-size:clamp(20px, 1.8vw, 27px) !important;
+  line-height:1.15;
+}
+.home-venue__room p {
+  max-width:none;
+  margin:0;
+  color:rgb(238 224 197 / .88);
+  font-size:clamp(15px, 1.2vw, 18px) !important;
+  line-height:1.55;
+}
+.home-story__media img[src$='restaurant-chef.png'] { object-position:center 28%; }
+
+/* The loyalty levels visual should fit in a typical desktop viewport without
+   sacrificing legibility, while retaining the full-width mobile layout. */
+.loyalty-program-visual {
+  padding:clamp(20px, 3vw, 40px) clamp(16px, 4vw, 64px);
+}
+.loyalty-program-visual img { max-width:960px; }
+
+@media (max-width:700px) {
+  .home-venue__rooms { grid-template-columns:1fr; gap:14px; margin:28px 0 38px; }
+  .home-venue__floor { padding:24px 20px; }
+  .home-venue__room + .home-venue__room { margin-top:22px; padding-top:22px; }
+  .loyalty-program-visual { padding:16px 12px; }
+  .loyalty-program-visual img { max-width:100%; }
+}
+
 @media (max-width:700px) {
   .site-header::before { inset:-900% -46%; opacity:.24; }
   .site-footer::before { inset:-260% -46%; opacity:.20; }
