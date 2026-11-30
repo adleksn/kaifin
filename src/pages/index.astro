@@ -43,6 +43,10 @@ import { generatedImages, homeCuisine, homeSettings, homeVenue, withBase } from 
       {homeVenue.floors.map((floor) => <section class="home-venue__floor"><p class="home-venue__floor-label">{floor.floor}</p>{floor.rooms.map((room) => <div class="home-venue__room"><h3>{room.title}</h3><p>{room.description}</p></div>)}</section>)}
     </div>
     <PhotoCarousel ariaLabel="Пространство ресторана" images={homeVenue.images} className="home-venue__gallery" />
+    <section class="home-venue__after-gallery">
+      <h3>{homeVenue.afterGallery.title}</h3>
+      <p>{homeVenue.afterGallery.description}</p>
+    </section>
   </section>
 
   {homeSettings.showTeamOnHome && <section class="home-team"><div class="home-team__heading"><h2>Команда Кайфына</h2><p>Люди, которые создают атмосферу ресторана.</p><a class="text-link" href={withBase('/team')}>Познакомиться с командой</a></div><TeamCarousel /></section>}
