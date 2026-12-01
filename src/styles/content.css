@@ -2641,7 +2641,9 @@ body:has(.banquet-hero) { overflow-x:clip; }
 .home-hero {
   display:grid;
   grid-template-rows:minmax(0, 1fr) auto;
-  height:100svh;
+  /* The desktop header is in normal document flow, therefore exclude its
+     88px height so the complete action row lands in the first viewport. */
+  height:calc(100svh - 88px);
   min-height:0;
   overflow:hidden;
   background:var(--brand-red);
