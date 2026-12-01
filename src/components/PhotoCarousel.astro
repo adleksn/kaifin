@@ -37,7 +37,17 @@ const { ariaLabel, images, className = '' } = Astro.props;
     if (!viewport || !dialog || !lightboxImage) return;
 
     carousel.querySelectorAll<HTMLButtonElement>('[data-photo-carousel-direction]').forEach((button) => button.addEventListener('click', () => {
-      viewport.scrollBy({ left: viewport.clientWidth * .82 * Number(button.dataset.photoCarouselDirection), behavior: 'smooth' });
+      const direction = Number(button.dataset.photoCarouselDirection);
+      const maxScrollLeft = Math.max(0, viewport.scrollWidth - viewport.clientWidth);
+      const atStart = viewport.scrollLeft <= 2;
+      const atEnd = viewport.scrollLeft >= maxScrollLeft - 2;
+
+      if ((direction > 0 && atEnd) || (direction < 0 && atStart)) {
+        viewport.scrollTo({ left: direction > 0 ? 0 : maxScrollLeft, behavior: 'smooth' });
+        return;
+      }
+
+      viewport.scrollBy({ left: viewport.clientWidth * .82 * direction, behavior: 'smooth' });
     }));
 
     carousel.querySelectorAll<HTMLButtonElement>('[data-photo-carousel-open]').forEach((button) => button.addEventListener('click', () => {

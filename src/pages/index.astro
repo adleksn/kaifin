@@ -24,9 +24,9 @@ import { generatedImages, homeCuisine, homeSettings, homeVenue, withBase } from 
     <div class="home-story__content">
       <div class="home-story__copy">
         <h2>Ресторан «Кайфын» — место встречи</h2>
-        <p>В основе визуального языка — образ Шёлкового пути, который веками соединял Восток и Запад, разные культуры, традиции и вкусы.</p>
-        <p>Эта идея отражается и в интерьере, и в фирменном стиле, и в кухне ресторана. Плавные линии, природные фактуры и образы маршрутов символизируют движение и соединение разных культур.</p>
-        <p>«Кайфын» — это место, где Восток и Запад встречаются за одним столом, а знакомые вкусы открываются по-новому.</p>
+        <p>Веками Восток и Запад соединял знаменитый Шёлковый путь — маршрут, что переплетал культуры, традиции и вкусы.</p>
+        <p>Он вдохновил нас на создание пространства, в котором гармонично сочетаются плавные линии, природные фактуры, и кухни разных уголков мира. Образы маршрутов в интерьере напоминают о движении, соединении культур.</p>
+        <p>«Кайфын» — это место, где Восток и Запад встречаются за одним столом. Здесь можно открыть для себя новые вкусы и иначе взглянуть на привычные блюда.</p>
       </div>
     </div>
   </section>
@@ -38,7 +38,7 @@ import { generatedImages, homeCuisine, homeSettings, homeVenue, withBase } from 
   </section>
 
   <section class="home-venue home-section">
-    <div class="home-section__heading"><h2>{homeVenue.title}</h2><p>{homeVenue.description}</p></div>
+    <div class="home-section__heading"><h2>{homeVenue.title}</h2><p>{homeVenue.description}</p><p class="home-venue__note">{homeVenue.note}</p></div>
     <div class="home-venue__rooms">
       {homeVenue.floors.map((floor) => <section class="home-venue__floor"><p class="home-venue__floor-label">{floor.floor}</p>{floor.rooms.map((room) => <div class="home-venue__room"><h3>{room.title}</h3><p>{room.description}</p></div>)}</section>)}
     </div>
@@ -46,6 +46,11 @@ import { generatedImages, homeCuisine, homeSettings, homeVenue, withBase } from 
     <section class="home-venue__after-gallery">
       <h3>{homeVenue.afterGallery.title}</h3>
       <p>{homeVenue.afterGallery.description}</p>
+    </section>
+    <section class="home-venue__after-gallery home-venue__after-gallery--floor">
+      <p class="home-venue__floor-label">{homeVenue.afterGalleryFloor.floor}</p>
+      <h3>{homeVenue.afterGalleryFloor.title}</h3>
+      <p>{homeVenue.afterGalleryFloor.description}</p>
     </section>
   </section>
 
