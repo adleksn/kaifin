@@ -2711,20 +2711,13 @@ body:has(.banquet-hero) { overflow-x:clip; }
   border:0;
 }
 
-/* A compact, resilient VK mark avoids the malformed legacy SVG. */
-.footer-socials__vk-mark {
-  display:grid;
-  width:18px;
-  height:18px;
-  place-items:center;
-  border-radius:4px;
-  background:currentColor;
-  color:var(--brand-red);
-  font-family:'Kaifyn Inter', Inter, Arial, sans-serif;
-  font-size:7px;
-  font-weight:800;
-  letter-spacing:-.08em;
-  line-height:1;
+/* Fixed-size official VK mark, independent of the surrounding text metrics. */
+.footer-socials__vk-icon {
+  display:block;
+  width:20px;
+  height:20px;
+  flex:0 0 20px;
+  fill:currentColor;
 }
 
 @media (max-width:700px) {
