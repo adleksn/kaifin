@@ -41,12 +41,12 @@ import { generatedImages, homeCuisine, homeSettings, homeVenue, withBase } from 
     <div class="home-section__heading"><h2>{homeVenue.title}</h2><p>{homeVenue.description}</p><p class="home-venue__note">{homeVenue.note}</p></div>
     <div class="home-venue__rooms">
       {homeVenue.floors.map((floor) => <section class="home-venue__floor"><p class="home-venue__floor-label">{floor.floor}</p>{floor.rooms.map((room) => <div class="home-venue__room"><h3>{room.title}</h3><p>{room.description}</p></div>)}</section>)}
+      <section class="home-venue__floor home-venue__floor--bar">
+        <h3>{homeVenue.afterGallery.title}</h3>
+        <p>{homeVenue.afterGallery.description}</p>
+      </section>
     </div>
     <PhotoCarousel ariaLabel="Пространство ресторана" images={homeVenue.images} className="home-venue__gallery" />
-    <section class="home-venue__after-gallery">
-      <h3>{homeVenue.afterGallery.title}</h3>
-      <p>{homeVenue.afterGallery.description}</p>
-    </section>
     <section class="home-venue__after-gallery home-venue__after-gallery--floor">
       <p class="home-venue__floor-label">{homeVenue.afterGalleryFloor.floor}</p>
       <h3>{homeVenue.afterGalleryFloor.title}</h3>
