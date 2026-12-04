@@ -1,0 +1,2 @@
+<?php $background = get_field('cta_background'); ?>
+<section class="kaifin-cta"<?php if ($background) : ?> style="background-image:url('<?php echo esc_url(wp_get_attachment_image_url($background, 'full')); ?>')"<?php endif; ?>><h2><?php echo esc_html(get_field('cta_title')); ?></h2><p><?php echo esc_html(get_field('cta_text')); ?></p><?php echo kaifin_link(get_field('cta_link'), 'primary-button'); ?></section>

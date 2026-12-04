@@ -1,0 +1,70 @@
+/* WordPress bridge for ACF blocks. The brand stylesheet is preserved in the
+   copied assets; these rules only cover the Gutenberg block wrappers. */
+.wp-site-blocks, main > .wp-block { margin:0; }
+.home-section, .kaifin-cta { padding:clamp(52px, 7vw, 110px) clamp(20px, 9vw, 150px); }
+.home-venue__floor > img, .kaifin-card > img { display:block; width:100%; margin:0 0 18px; border-radius:18px; object-fit:cover; }
+.home-venue__floor > h3, .kaifin-card > h3 { margin:0 0 8px; color:var(--brand-cream); }
+.home-venue__floor > p, .kaifin-card > p { margin:0; color:rgb(238 224 197 / .88); }
+.kaifin-cards__grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:clamp(16px, 2vw, 28px); }
+.kaifin-card { min-width:0; padding:18px; background:rgb(19 3 0 / .12); }
+.kaifin-facts__grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:clamp(14px, 2vw, 28px); }
+.kaifin-fact { display:grid; justify-items:center; gap:8px; min-width:0; padding:clamp(18px, 2vw, 30px); text-align:center; background:rgb(19 3 0 / .12); }
+.kaifin-fact__icon { width:30px; height:30px; object-fit:contain; }
+.kaifin-fact strong { color:var(--brand-cream); font-size:clamp(31px, 5vw, 48px); font-weight:700; letter-spacing:-.075em; }
+.kaifin-fact span { max-width:16ch; margin:2px auto 0; color:#eee0c5d1; font-size:clamp(13px, 1.3vw, 16px); line-height:1.25; }
+.kaifin-documents__list { display:grid; gap:12px; max-width:980px; }
+.kaifin-document { display:grid; grid-template-columns:minmax(48px, .15fr) minmax(0, 1fr) auto; align-items:center; gap:18px; padding:18px 0; border-top:1px solid rgb(238 224 197 / .3); }
+.kaifin-document:last-child { border-bottom:1px solid rgb(238 224 197 / .3); }
+.kaifin-document > span { color:var(--brand-amber); font-weight:700; }
+.kaifin-document h3 { margin:0; color:var(--brand-cream); font-size:clamp(18px, 1.8vw, 27px); }
+.kaifin-document .primary-button { width:auto; margin:0; white-space:nowrap; }
+.kaifin-form__fields { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:18px; max-width:900px; }
+.kaifin-form__field { display:grid; gap:8px; color:var(--brand-cream); }
+.kaifin-form__field span { font-size:14px; }
+.kaifin-form__field input, .kaifin-form__field textarea { width:100%; border:1px solid rgb(238 224 197 / .55); border-radius:12px; background:rgb(19 3 0 / .18); color:var(--brand-cream); font:inherit; padding:13px 15px; }
+.kaifin-form__field textarea { min-height:120px; resize:vertical; }
+.kaifin-form__fields .primary-button { justify-self:start; margin:4px 0 0; }
+.kaifin-form__notice { max-width:900px; margin:0 0 18px; color:var(--brand-amber); }
+.kaifin-banner { display:grid; align-items:end; min-height:clamp(430px, 55vw, 680px); padding:clamp(42px, 8vw, 128px) clamp(22px, 9vw, 150px); background-color:var(--brand-red); background-position:center; background-size:cover; color:var(--brand-cream); }
+.kaifin-banner__content { max-width:760px; }
+.kaifin-banner__eyebrow { margin:0 0 14px; color:var(--brand-gold); font-size:.8rem; letter-spacing:.12em; text-transform:uppercase; }
+.kaifin-banner h1 { max-width:12ch; margin:0; font-size:clamp(42px, 6vw, 88px); line-height:.98; }
+.kaifin-banner__text { max-width:60ch; margin:22px 0 0; font-size:clamp(18px, 2vw, 26px); line-height:1.35; }
+.kaifin-banner__actions { display:flex; flex-wrap:wrap; align-items:center; gap:22px; margin-top:30px; }
+.kaifin-banner__actions .primary-button { width:auto; }
+.kaifin-contacts__grid { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:16px; margin-top:32px; }
+.kaifin-contacts__item { min-width:0; padding:24px; border:1px solid rgba(238,224,197,.32); }
+.kaifin-contacts__item span { display:block; margin-bottom:10px; color:var(--brand-gold); font-size:.76rem; letter-spacing:.11em; text-transform:uppercase; }
+.kaifin-contacts__item p, .kaifin-contacts__item .text-link { margin:0; overflow-wrap:anywhere; }
+.kaifin-contacts__map { margin-top:28px; aspect-ratio:16 / 6; overflow:hidden; }
+.kaifin-contacts__map iframe { display:block; width:100%; height:100%; border:0; }
+.kaifin-contacts__route { max-width:720px; margin-top:30px; }
+.kaifin-contacts__route h3 { margin:0 0 10px; }
+.kaifin-contacts__route p { margin:0 0 20px; }
+.kaifin-cta { position:relative; background-color:var(--brand-red); background-position:center; background-size:cover; color:var(--brand-cream); }
+.kaifin-cta h2 { max-width:15ch; margin:0 0 16px; }
+.kaifin-cta p { max-width:56ch; margin:0 0 28px; }
+.loyalty-faq__item summary { cursor:pointer; color:var(--brand-cream); font-size:clamp(18px, 1.5vw, 24px); font-weight:700; }
+.loyalty-faq__item p { padding-top:12px; color:rgb(238 224 197 / .82); }
+.footer-social { display:inline-flex; margin-right:16px; }
+.footer-social { align-items:center; gap:8px; }
+.footer-social__icon { width:22px; height:22px; object-fit:contain; }
+.site-header__nav > li, .mobile-menu li { list-style:none; }
+.site-header__nav > li > a, .mobile-menu li > a { color:inherit; text-decoration:none; }
+.site-footer__nav ul { display:flex; flex-wrap:wrap; gap:12px 22px; padding:0; margin:32px 0 0; list-style:none; }
+.site-footer__nav a { color:var(--brand-cream); text-decoration:none; }
+.kaifin-modal[hidden] { display:none; }
+.kaifin-modal { position:fixed; z-index:9999; inset:0; display:grid; place-items:center; padding:20px; }
+.kaifin-modal__backdrop { position:absolute; inset:0; background:rgb(19 3 0 / .7); }
+.kaifin-modal__dialog { position:relative; z-index:1; width:min(100%, 560px); min-height:300px; overflow:hidden; border:1px solid var(--brand-amber); border-radius:24px; background:var(--brand-red) center / cover no-repeat; box-shadow:0 24px 60px rgb(0 0 0 / .45); }
+.kaifin-modal__dialog::before { position:absolute; inset:0; content:""; background:rgb(19 3 0 / .45); }
+.kaifin-modal__content { position:relative; z-index:1; padding:clamp(44px, 7vw, 68px) clamp(24px, 5vw, 50px); }
+.kaifin-modal__content h2 { margin:0 0 14px; color:var(--brand-cream); font-size:clamp(34px, 5vw, 56px); }
+.kaifin-modal__content p { margin:0 0 26px; color:rgb(238 224 197 / .9); }
+.kaifin-modal__close { position:absolute; z-index:2; display:grid; place-items:center; top:16px; right:16px; width:46px; height:46px; padding:0; border:1px solid var(--brand-amber); border-radius:50%; background:var(--brand-cream); color:var(--brand-red); cursor:pointer; }
+.kaifin-modal__close svg { width:21px; height:21px; stroke:currentColor; stroke-width:2.5; fill:none; stroke-linecap:round; }
+@media (max-width:700px) { .kaifin-cards__grid { grid-template-columns:1fr; } }
+@media (max-width:700px) { .kaifin-document { grid-template-columns:40px minmax(0, 1fr); } .kaifin-document .primary-button { grid-column:2; justify-self:start; } }
+@media (max-width:700px) { .kaifin-form__fields { grid-template-columns:1fr; } }
+@media (max-width:700px) { .kaifin-banner { min-height:520px; padding:42px 24px; } .kaifin-banner__actions { align-items:stretch; flex-direction:column; gap:16px; } }
+@media (max-width:700px) { .kaifin-contacts__grid { grid-template-columns:1fr; } .kaifin-contacts__map { aspect-ratio:4 / 5; } }

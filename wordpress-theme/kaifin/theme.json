@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        { "slug": "red", "name": "Фирменный красный", "color": "#943524" },
+        { "slug": "cream", "name": "Кремовый", "color": "#f3e2c2" },
+        { "slug": "dark", "name": "Тёмный", "color": "#170400" }
+      ]
+    },
+    "typography": { "fluid": true }
+  },
+  "styles": {
+    "color": { "background": "#943524", "text": "#f3e2c2" },
+    "elements": { "link": { "color": { "text": "#f3e2c2" } } }
+  }
+}

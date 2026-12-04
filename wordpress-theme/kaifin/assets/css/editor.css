@@ -1,0 +1,3 @@
+/* Gutenberg preview keeps the restaurant palette without applying front-end layout chrome. */
+.editor-styles-wrapper { background:#963424; color:#eee0c5; }
+.editor-styles-wrapper .acf-block-preview { color:#eee0c5; }

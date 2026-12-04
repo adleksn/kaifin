@@ -1,0 +1,2 @@
+<?php $items = get_field('faq_items') ?: []; ?>
+<section class="home-section kaifin-faq"><div class="home-section__heading"><h2><?php echo esc_html(get_field('faq_title')); ?></h2></div><div class="loyalty-faq"><?php foreach ($items as $index => $item) : ?><details class="loyalty-faq__item"><summary><?php echo esc_html($item['faq_question'] ?? ''); ?></summary><p><?php echo esc_html($item['faq_answer'] ?? ''); ?></p></details><?php endforeach; ?></div></section>
