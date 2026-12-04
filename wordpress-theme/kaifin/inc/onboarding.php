@@ -36,8 +36,10 @@ if (defined('WP_CLI') && WP_CLI) {
                 WP_CLI::warning('Не удалось создать вложение: ' . $filename);
                 return 0;
             }
-            $metadata = wp_generate_attachment_metadata($attachment_id, $upload['file']);
-            wp_update_attachment_metadata($attachment_id, $metadata);
+            // Source photographs are intentionally kept at their supplied dimensions.
+            // Generating every intermediate size during initial installation can exceed
+            // the shared hosting memory limit for the high-resolution gallery assets.
+            wp_update_attachment_metadata($attachment_id, []);
             return (int) $attachment_id;
         };
         $media = [
